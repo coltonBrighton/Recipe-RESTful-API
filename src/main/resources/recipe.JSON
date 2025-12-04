@@ -1,0 +1,14 @@
+{
+  "name": "Classic Chocolate Chip Cookies",
+  "description": "Delicious homemade cookies with crispy edges and chewy centers, loaded with rich chocolate chips.",
+  "prepTime": "15",
+  "cookTime": "12",
+  "servings": "24"
+},
+{
+  "name": "Creamy Mushroom Risotto",
+  "description": "Rich and creamy Italian rice dish cooked with sautéed mushrooms, white wine, and parmesan cheese.",
+  "prepTime": "20",
+  "cookTime": "30",
+  "servings": "4"
+}

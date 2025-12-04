@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    username: recipes
+    password: recipes
+    url: jdbc:mysql://localhost:3306/recipes
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
